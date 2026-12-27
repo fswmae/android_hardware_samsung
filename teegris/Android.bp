@@ -24,6 +24,7 @@ cc_library_headers {
     name: "libteecl_headers",
     vendor_available: true,
     export_include_dirs: ["."],
+    vendor: true,
 }
 
 cc_library_shared {
